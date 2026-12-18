@@ -12,7 +12,7 @@ public Plugin myinfo =
 	name = "Show Damage",
 	author = "GAMMA CASE",
 	description = "Shows damage like in fortnite",
-	version = "1.2.3",
+	version = "1.2.4",
 	url = "http://steamcommunity.com/id/_GAMMACASE_/"
 }
 
